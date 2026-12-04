@@ -1,4 +1,7 @@
 # Mystery Escape Game
+
+![Static Badge](https://img.shields.io/badge/Python-3.x-blue)
+
 Mystery Escape Game is a simple Python text-based game.
 
 In this game you wake up in a locked room. You need to find a key and escape from the room.
@@ -8,3 +11,11 @@ In this game you wake up in a locked room. You need to find a key and escape fro
 2. Open the project folder in VS Code 
 3. Open the Terminal 
 4. Run this commend: `Python main.py`
+
+## ScreenShot
+![Game Screenshot](images/pic/2026-12-04_111248.png)
+
+![Game Screenshot](images/pic/2026-12-04_111248.png)
+
+![Game Screenshot](images/pic/2026-12-04_111248.png)
+
