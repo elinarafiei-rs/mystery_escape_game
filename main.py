@@ -12,6 +12,11 @@ def play_room():
     has_key = False
     score = 0
     while True:
+        print() 
+        print("------------------------------") 
+        print("Current Score:", score) 
+        print("------------------------------") 
+
         print()
         print("What do you want to do?")
         print("1. Check the door")
