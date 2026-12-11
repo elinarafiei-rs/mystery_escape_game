@@ -1,4 +1,6 @@
-# Mystery Escape Game
+# Projects
+
+## Mystery Escape Game
 
 ![Static Badge](https://img.shields.io/badge/Python-3.x-blue)
 
